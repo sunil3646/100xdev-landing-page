@@ -24,8 +24,8 @@
     align-items: center;
     gap: 20px;
    color:  rgb(0, 27, 94);
-    padding-left: 100px;  /* instead of 135px */
-  padding-top: 40px;
+    padding-left: 135px; 
+  padding-top: 0px;
 }
 
 #left h4{
